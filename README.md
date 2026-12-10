@@ -24,6 +24,7 @@ This project was developed using HTML, CSS, and Bootstrap 5, with a focus on res
 
 ## Project Structure
 
+```text
 TinDog-Website/
 │
 ├── index.html
@@ -44,7 +45,7 @@ TinDog-Website/
     ├── hero.png
     ├── features.png
     └── pricing.png
-
+```
 
 ## Getting Started
 
